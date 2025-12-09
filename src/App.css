@@ -1,0 +1,49 @@
+body{
+  background: url(food.jpg);
+  background-size: cover;
+}
+
+.app{
+  display: flex;
+  justify-content: space-around;
+}
+
+h1{
+  background-color: #5667cca1;
+  font-family: "Funnel Display", sans-serif;
+  font-size: 50px;
+}
+
+.button-add{
+  color: black;
+  font-family: "Funnel Display", sans-serif;
+  border-radius: 18px;
+  font-size: 17px;
+  padding: 15px;
+  cursor: pointer;
+}
+
+.whole-plan{
+  width: 70%;
+  height: 100vh;
+}
+
+.myInput{
+  width: 70%;
+  height: 20px;
+  padding: 16px;
+  border-radius: 20px;
+  display: block;
+  margin-top: 30px;
+  font-family: "Funnel Display", sans-serif;
+}
+
+textarea{
+  display: block;
+  border: 1px solid #ddd;
+  margin-top: 30px;
+  width: 70%;
+  padding: 20px;
+  height: 200px;
+  font-family: "Funnel Display", sans-serif;
+}
